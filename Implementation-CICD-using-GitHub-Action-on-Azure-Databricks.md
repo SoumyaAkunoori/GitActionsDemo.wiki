@@ -101,10 +101,7 @@ The "run-CD" job is conditional and gets triggered only if the "run-cd" input is
 In summary, this YAML script defines a CI/CD pipeline that runs a CI job to check out the specified branch and run CI tasks against the specified local path, and a conditional CD job that deploys the notebooks to a remote path on Databricks if the "run-cd" input is set to true, and only if the "run-CI" job completes successfully.
 
 Reference links:
-
 https://www.databricks.com/blog/2022/06/02/automate-your-data-and-ml-workflows-with-github-actions-for-databricks.html 
-
 https://learn.microsoft.com/en-us/azure/databricks/dev-tools/ci-cd/ci-cd-github 
-
 https://github.com/features/actions
 
