@@ -65,4 +65,5 @@ In the CD step we deploying notebooks into workspace from the GitHub Repository 
 Reference link:
 https://www.databricks.com/blog/2022/06/02/automate-your-data-and-ml-workflows-with-github-actions-for-databricks.html
 https://learn.microsoft.com/en-us/azure/databricks/dev-tools/ci-cd/ci-cd-github
+https://github.com/features/actions
 
