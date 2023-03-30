@@ -1,10 +1,10 @@
-Overview:
+**Overview:**
  This Document gives you guidelines and best practices to implement Continuous integration and Continuous Deployment using GitHub Actions for Mars-ODDA-Devops/Reference-implementation-databricks. 
 
-Azure Databricks:
+**Azure Databricks:**
 Azure Databricks is a unified set of tools for building, deploying, sharing, and maintaining enterprise-grade data solutions at scale. The Azure Databricks Lakehouse Platform integrates with cloud storage and security in your cloud account, and manages and deploys cloud infrastructure on your behalf.
 
-What is Azure Databricks used for?
+**What is Azure Databricks used for?**
 Our customers use Azure Databricks to process, store, clean, share, analyze, model, and monetize their datasets with solutions from BI to machine learning. Use the Azure Databricks platform to build and deploy data engineering workflows, machine learning models, analytics dashboards, and more.
 
 The Azure Databricks workspace provides a unified interface and tools for most data tasks, including:
@@ -26,10 +26,10 @@ In addition to the workspace UI, you can interact with Azure Databricks programm
  * Terraform
 
 Azure Databricks Continuous Integration and Continuous Deployment will be done by GitHub Actions here. 
-Why we go with GitHub actions:
-GitHub Actions makes it easy to automate all your software workflows, now with world-class CI/CD. Build, test, and deploy your code right from GitHub. Make code reviews, branch management, and issue triaging work the way you want.
+**Why we go with GitHub actions:**
+GitHub Actions makes it easy to automate all your software workflows, now with world-class CI/CD. Build, test, and deploy your code right from GitHub. Make code reviews, branch management, and issue triaging work the way you want. GitHub action continuous integration and continuous deployment (CI/CD) Templates are an open source tool that makes it easy for software development teams to use existing CI tooling with Databricks Jobs. Furthermore, it includes pipeline templates with Databricks’ best practices baked in that run on both Azure and AWS so developers can focus on writing code that matters instead of having to set up full testing, integration and deployment systems.
 
-Goals:
+**Goals:**
 1.Create a Databricks workspace
 2.Set up a GitHub repository
 3.Set up GitHub Actions
