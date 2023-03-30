@@ -25,6 +25,10 @@ In addition to the workspace UI, you can interact with Azure Databricks programm
  * CLI
  * Terraform
 
+Azure Databricks Continuous Integration and Continuous Deployment will be done by GitHub Actions here. 
+Why we go with GitHub actions:
+GitHub Actions makes it easy to automate all your software workflows, now with world-class CI/CD. Build, test, and deploy your code right from GitHub. Make code reviews, branch management, and issue triaging work the way you want.
+
 Goals:
 1.Create a Databricks workspace
 2.Set up a GitHub repository
