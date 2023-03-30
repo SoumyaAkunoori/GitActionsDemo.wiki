@@ -77,13 +77,7 @@ By implementing this CI pipeline, you can catch issues earlier in the developmen
 ## 6. Continuous Deployment:
 The CD pipeline is responsible for deploying the code changes that have passed the tests in the CI pipeline. In this case, the CD pipeline is implemented using GitHub Actions and the Databricks platform.
 
-The pipeline is triggered when the CI pipeline completes successfully and the changes are ready to be deployed.
-
-The pipeline runs on an Ubuntu virtual machine provided by GitHub.
-
-The repository is checked out to the virtual machine.
-
-The Databricks CLI is installed on the virtual machine using the Microsoft install-databricks-cli action.
+The pipeline is triggered when the CI pipeline completes successfully and the changes are ready to be deployed. This runs on an Ubuntu virtual machine provided by GitHub. The repository is checked out to the virtual machine. The Databricks CLI is installed on the virtual machine using the Microsoft install-databricks-cli action.
 
 The notebooks are deployed to Databricks using the Microsoft databricks-import-notebook action. This action uses the Databricks host URL and token stored as secrets in the repository to authenticate with the Databricks platform. The local-path and remote-path inputs are passed to the action to specify the local path of the notebooks to deploy and the remote path to deploy them to on the Databricks platform.
 
