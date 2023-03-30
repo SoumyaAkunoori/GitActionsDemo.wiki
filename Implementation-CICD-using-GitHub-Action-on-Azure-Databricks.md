@@ -1,5 +1,5 @@
 
-#  1. Why GitHub Actions:
+## 1. Why GitHub Actions:
  **1.1 Integration with GitHub:** GitHub Actions is natively integrated with GitHub, which means that developers can easily define and manage their CICD workflows directly in their GitHub repository. This provides a seamless experience for developers and simplifies the process of managing code changes and deployments.
 
  **1.2 Flexibility:** GitHub Actions is a flexible platform that allows developers to define custom workflows using YAML files. This flexibility allows developers to create workflows that are tailored to their specific needs and workflows, making it a powerful tool for building complex CICD pipelines.
@@ -12,7 +12,7 @@
 
 Overall, GitHub Actions is a powerful and flexible platform that offers many benefits for implementing CICD workflows. Its native integration with GitHub, flexibility, extensibility, ease of use, and cost-effectiveness make it a popular choice for many software development teams.
 
-2. Overview:
+## 2. Overview
 Here is an overview of how you can implement Continuous Integration and Continuous Deployment (CICD) using GitHub Actions on Azure Databricks:
 
 **2.1 Set up your Azure Databricks workspace:** First, create an Azure Databricks workspace and configure it to work with your GitHub repository. You'll need to generate an access token for your Azure Databricks workspace and add it as a secret in your GitHub repository.
