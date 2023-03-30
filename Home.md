@@ -7,24 +7,6 @@ Azure Databricks is a unified set of tools for building, deploying, sharing, and
 **What is Azure Databricks used for?**
 Our customers use Azure Databricks to process, store, clean, share, analyze, model, and monetize their datasets with solutions from BI to machine learning. Use the Azure Databricks platform to build and deploy data engineering workflows, machine learning models, analytics dashboards, and more.
 
-The Azure Databricks workspace provides a unified interface and tools for most data tasks, including:
-
-Data processing workflows scheduling and management
-Working in SQL
-Generating dashboards and visualizations
-Data ingestion
-Managing security, governance, and HA/DR
-Data discovery, annotation, and exploration
-Compute management
-Machine learning (ML) modeling and tracking
-ML model serving
-Source control with Git
-In addition to the workspace UI, you can interact with Azure Databricks programmatically with the following tools:
-
- * REST API
- * CLI
- * Terraform
-
 Azure Databricks Continuous Integration and Continuous Deployment will be done by GitHub Actions here. 
 
 **Why we go with GitHub actions:**
