@@ -53,5 +53,44 @@ Azure Databricks is also a widely used cloud-based data engineering platform tha
 
 Overall, the outlook for implementing CICD using GitHub Actions on Azure Databricks is positive, as it can help organizations streamline their software development processes, reduce errors, and accelerate time-to-market.
 
+## 5. Continuous Implementation:
+brief overview of the CI pipeline script 
+
+The script is written in YAML format and starts with an "on" event trigger for a workflow call with two required inputs: branch and path.
+
+The script defines three jobs:
+
+**5.1 pylint:** This job installs Pylint and runs it on all Python files in the specified path, generating a report in JSON format. The report is then uploaded as an artifact.
+
+**5.2 pytest:** This job installs dependencies, runs pytest, and generates a coverage report in XML format. The report is then uploaded as an artifact.
+
+**5.3 sonar:** This job runs a SonarQube scan on the codebase, using the SonarQube Scan Action. It requires the pytest job to have completed successfully and uses the SONAR_TOKEN and SONAR_HOST_URL secrets to authenticate with the SonarQube server.
+
+By implementing this CI pipeline, you can catch issues earlier in the development cycle, improve code quality, ensure consistent coding standards, and ultimately reduce the likelihood of introducing bugs and other issues into your production code.
+
+## 6. Continuous Deployment:
+The CD pipeline is responsible for deploying the code changes that have passed the tests in the CI pipeline. In this case, the CD pipeline is implemented using GitHub Actions and the Databricks platform.
+
+The pipeline is triggered when the CI pipeline completes successfully and the changes are ready to be deployed.
+
+The pipeline runs on an Ubuntu virtual machine provided by GitHub.
+
+The repository is checked out to the virtual machine.
+
+The Databricks CLI is installed on the virtual machine using the Microsoft install-databricks-cli action.
+
+The notebooks are deployed to Databricks using the Microsoft databricks-import-notebook action. This action uses the Databricks host URL and token stored as secrets in the repository to authenticate with the Databricks platform. The local-path and remote-path inputs are passed to the action to specify the local path of the notebooks to deploy and the remote path to deploy them to on the Databricks platform.
+
+Overall, this CD pipeline automates the deployment of changes from the repository to the Databricks platform, reducing the manual effort and potential for errors that come with manual deployments.
+
+## 6. GitHub Workflow for Continuous Integration and Continuous Deployment (CI/CD) of Databricks Notebooks:
+This is a YAML script defining a CI/CD workflow for a Databricks project. The script specifies two jobs, "run-CI" and "run-CD", triggered by a "workflow_dispatch" event.
+
+The "run-CI" job uses the "CI.yaml" workflow from the "Mars-ODDA-Devops/Reference-implementation-databricks" repository to perform continuous integration tasks. This job checks out the specified branch and runs CI tasks against the specified local path for the notebooks.
+
+The "run-CD" job is conditional and gets triggered only if the "run-cd" input is set to true. This job uses the "CD.yaml" workflow from the same repository to deploy the notebooks to a remote path on the Databricks platform. This job requires the successful completion of the "run-CI" job as a dependency. The "local-path" input specifies the local path for the notebooks to be deployed, and the "remote-path" input specifies the remote path on Databricks where the notebooks should be deployed.
+
+In summary, this YAML script defines a CI/CD pipeline that runs a CI job to check out the specified branch and run CI tasks against the specified local path, and a conditional CD job that deploys the notebooks to a remote path on Databricks if the "run-cd" input is set to true, and only if the "run-CI" job completes successfully.
+
 
 
