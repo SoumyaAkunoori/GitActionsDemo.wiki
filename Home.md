@@ -26,6 +26,12 @@ Run tests and deploy code: Finally, run your tests and deploy your code to the D
 
 By following these steps, you can set up a complete CI/CD pipeline for your Databricks project using GitHub Actions. This will allow you to automate your testing and deployment processes, and ensure that your code is always up-to-date and error-free.
 
+In this particular project we are having both CI and CD yaml files are created separately and with CI-CD yaml pipeline we will trigger both CI and CD 
+in the CI step we are doing pytest , pylint and sonar test 
+In the CD step we deploying notebooks into workspace from the GitHub Repository to Databricks workspace 
 
 
+Reference link:
+https://www.databricks.com/blog/2022/06/02/automate-your-data-and-ml-workflows-with-github-actions-for-databricks.html
+https://learn.microsoft.com/en-us/azure/databricks/dev-tools/ci-cd/ci-cd-github
 
