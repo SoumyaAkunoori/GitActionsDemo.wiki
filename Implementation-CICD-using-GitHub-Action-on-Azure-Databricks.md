@@ -10,7 +10,7 @@
 
  **1.5 Cost-effective:** GitHub Actions is a cost-effective CICD solution, as it offers a generous free tier for public repositories and a reasonable pricing structure for private repositories. This makes it an attractive option for small and large organizations alike.
 
-Overall, GitHub Actions is a powerful and flexible platform that offers many benefits for implementing CICD workflows. Its native integration with GitHub, flexibility, extensibility, ease of use, and cost-effectiveness make it a popular choice for many software development teams.
+GitHub Actions is a powerful and flexible platform that offers many benefits for implementing CICD workflows. Its native integration with GitHub, flexibility, extensibility, ease of use, and cost-effectiveness make it a popular choice for many software development teams.
 
 ## 2. Overview
 Here is an overview of how you can implement Continuous Integration and Continuous Deployment (CICD) using GitHub Actions on Azure Databricks:
@@ -42,7 +42,7 @@ By implementing CICD, you can achieve the following benefits:
 
 **3.5 Time savings:** By automating the build, test, and deployment processes, developers can save time and focus on other critical tasks, such as developing new features or improving existing ones.
 
-Overall, implementing CICD using GitHub Actions on Azure Databricks can help you deliver high-quality code faster and more consistently, leading to better business outcomes.
+Implementing CICD using GitHub Actions on Azure Databricks can help you deliver high-quality code faster and more consistently, leading to better business outcomes.
 
 ## 4. Outlook:
 The outlook for implementing CICD using GitHub Actions on Azure Databricks is positive, as it offers several advantages to software development teams. As organizations continue to shift towards DevOps and agile development methodologies, CICD has become a critical component of the software development lifecycle.
@@ -51,7 +51,7 @@ By automating the build, test, and deployment processes, developers can achieve 
 
 Azure Databricks is also a widely used cloud-based data engineering platform that allows developers to process large datasets efficiently. By integrating Azure Databricks with GitHub Actions, developers can automate the deployment of data pipelines and machine learning models, improving the efficiency of data processing and reducing time-to-insight.
 
-Overall, the outlook for implementing CICD using GitHub Actions on Azure Databricks is positive, as it can help organizations streamline their software development processes, reduce errors, and accelerate time-to-market.
+The outlook for implementing CICD using GitHub Actions on Azure Databricks is positive, as it can help organizations streamline their software development processes, reduce errors, and accelerate time-to-market.
 
 ## 5. Continuous Implementation:
 brief overview of the CI pipeline script 
@@ -81,7 +81,7 @@ The Databricks CLI is installed on the virtual machine using the Microsoft insta
 
 The notebooks are deployed to Databricks using the Microsoft databricks-import-notebook action. This action uses the Databricks host URL and token stored as secrets in the repository to authenticate with the Databricks platform. The local-path and remote-path inputs are passed to the action to specify the local path of the notebooks to deploy and the remote path to deploy them to on the Databricks platform.
 
-Overall, this CD pipeline automates the deployment of changes from the repository to the Databricks platform, reducing the manual effort and potential for errors that come with manual deployments.
+This CD pipeline automates the deployment of changes from the repository to the Databricks platform, reducing the manual effort and potential for errors that come with manual deployments.
 
 ## 6. GitHub Workflow for Continuous Integration and Continuous Deployment (CI/CD) of Databricks Notebooks:
 This is a YAML script defining a CI/CD workflow for a Databricks project. The script specifies two jobs, "run-CI" and "run-CD", triggered by a "workflow_dispatch" event.
