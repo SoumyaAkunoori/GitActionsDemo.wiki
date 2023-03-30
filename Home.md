@@ -1,6 +1,30 @@
 Overview:
  This Document gives you guidelines and best practices to implement Continuous integration and Continuous Deployment using GitHub Actions for Mars-ODDA-Devops/Reference-implementation-databricks. 
 
+Azure Databricks:
+Azure Databricks is a unified set of tools for building, deploying, sharing, and maintaining enterprise-grade data solutions at scale. The Azure Databricks Lakehouse Platform integrates with cloud storage and security in your cloud account, and manages and deploys cloud infrastructure on your behalf.
+
+What is Azure Databricks used for?
+Our customers use Azure Databricks to process, store, clean, share, analyze, model, and monetize their datasets with solutions from BI to machine learning. Use the Azure Databricks platform to build and deploy data engineering workflows, machine learning models, analytics dashboards, and more.
+
+The Azure Databricks workspace provides a unified interface and tools for most data tasks, including:
+
+Data processing workflows scheduling and management
+Working in SQL
+Generating dashboards and visualizations
+Data ingestion
+Managing security, governance, and HA/DR
+Data discovery, annotation, and exploration
+Compute management
+Machine learning (ML) modeling and tracking
+ML model serving
+Source control with Git
+In addition to the workspace UI, you can interact with Azure Databricks programmatically with the following tools:
+
+ * REST API
+ * CLI
+ * Terraform
+
 Goals:
 1.Create a Databricks workspace
 2.Set up a GitHub repository
@@ -9,6 +33,8 @@ Goals:
 5.Create a deployment package
 6.Set up a Databricks cluster
 7.Run tests and deploy code
+
+
 
 Create a Databricks workspace: Before you start, you need to have a Databricks workspace to work with. If you don't have one, create a new workspace.
 
@@ -26,6 +52,7 @@ Run tests and deploy code: Finally, run your tests and deploy your code to the D
 
 By following these steps, you can set up a complete CI/CD pipeline for your Databricks project using GitHub Actions. This will allow you to automate your testing and deployment processes, and ensure that your code is always up-to-date and error-free.
 
+In this workflow, We will have CI.yaml and CD.yaml files that will be called and triggered in a CICD.yaml pipeline. In CICD.yaml we need to call both CI.yaml and CD.yaml so that the tests written as part of in CI.yaml will be run and test results will be published to JUNIT.xml
 In this particular Document we are having both CI and CD yaml files are created separately and with CI-CD yaml pipeline we will trigger both CI and CD 
 in the CI step we are doing pytest , pylint and sonar test 
 In the CD step we deploying notebooks into workspace from the GitHub Repository to Databricks workspace 
