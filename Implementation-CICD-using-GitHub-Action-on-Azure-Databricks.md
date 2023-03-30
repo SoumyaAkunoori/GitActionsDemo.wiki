@@ -83,7 +83,7 @@ The notebooks are deployed to Databricks using the Microsoft databricks-import-n
 
 This CD pipeline automates the deployment of changes from the repository to the Databricks platform, reducing the manual effort and potential for errors that come with manual deployments.
 
-## 6. GitHub Workflow for Continuous Integration and Continuous Deployment (CI/CD) of Databricks Notebooks:
+## 7. GitHub Workflow for Continuous Integration and Continuous Deployment (CI/CD) of Databricks Notebooks:
 This is a YAML script defining a CI/CD workflow for a Databricks project. The script specifies two jobs, "run-CI" and "run-CD", triggered by a "workflow_dispatch" event.
 
 The "run-CI" job uses the "CI.yaml" workflow from the "Mars-ODDA-Devops/Reference-implementation-databricks" repository to perform continuous integration tasks. This job checks out the specified branch and runs CI tasks against the specified local path for the notebooks.
