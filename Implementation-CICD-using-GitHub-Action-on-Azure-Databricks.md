@@ -64,8 +64,6 @@ The outlook for implementing CICD using GitHub Actions on Azure Databricks is po
 ## 5. Continuous Integration:
 brief overview of the CI pipeline script 
 
-The script is written in YAML format and starts with an "on" event trigger for a workflow call with two required inputs: branch and path.
-
 The script defines three jobs:
 
 **5.1 pylint:** This job installs Pylint and runs it on all Python files in the specified path, generating a report in JSON format. The report is then uploaded as an artifact.
