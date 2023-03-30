@@ -26,6 +26,7 @@ In addition to the workspace UI, you can interact with Azure Databricks programm
  * Terraform
 
 Azure Databricks Continuous Integration and Continuous Deployment will be done by GitHub Actions here. 
+
 **Why we go with GitHub actions:**
 GitHub Actions makes it easy to automate all your software workflows, now with world-class CI/CD. Build, test, and deploy your code right from GitHub. Make code reviews, branch management, and issue triaging work the way you want. GitHub action continuous integration and continuous deployment (CI/CD) Templates are an open source tool that makes it easy for software development teams to use existing CI tooling with Databricks Jobs. Furthermore, it includes pipeline templates with Databricks’ best practices baked in that run on both Azure and AWS so developers can focus on writing code that matters instead of having to set up full testing, integration and deployment systems.
 
