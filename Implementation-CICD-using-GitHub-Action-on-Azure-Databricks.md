@@ -1,3 +1,11 @@
+Table of Contents:
+1. Why GitHub Actions
+2. Overview
+3. Scope
+4. Outlook
+5. Continuous Integration
+6. Continuous Deployment
+7. GitHub Workflow for Continuous Integration and Continuous Deployment (CI/CD) of Databricks Notebooks
 
 ## 1. Why GitHub Actions:
  **1.1 Integration with GitHub:** GitHub Actions is natively integrated with GitHub, which means that developers can easily define and manage their CICD workflows directly in their GitHub repository. This provides a seamless experience for developers and simplifies the process of managing code changes and deployments.
@@ -53,7 +61,7 @@ Azure Databricks is also a widely used cloud-based data engineering platform tha
 
 The outlook for implementing CICD using GitHub Actions on Azure Databricks is positive, as it can help organizations streamline their software development processes, reduce errors, and accelerate time-to-market.
 
-## 5. Continuous Implementation:
+## 5. Continuous Integration:
 brief overview of the CI pipeline script 
 
 The script is written in YAML format and starts with an "on" event trigger for a workflow call with two required inputs: branch and path.
